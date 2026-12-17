@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Waste Management</title>
+    <link rel="stylesheet" href="food.css">
+</head>
+<body>
+
+<header>
+    <h1>Food Waste Management System</h1>
+    <p>Manage Food Inventory and Monitor Expiry Dates</p>
+</header>
+
+<main>
+
+    <section class="form-section">
+        <h2>Add Food Items</h2>
+
+        <form id="foodForm">
+            <label for="foodName">Food Name</label>
+            <input type="text" id="foodName" placeholder="Enter food name" required>
+
+            <label for="foodCategory">Food Category</label>
+            <select id="foodCategory" required>
+                <option value="">Select Category</option>
+                <option value="Vegetables">Vegetables</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Grains">Grains</option>
+                <option value="Dairy Products">Dairy Products</option>
+                <option value="Prepared Food">Prepared Food</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <label for="foodQuantity">Quantity (kg)</label>
+            <input type="number" id="foodQuantity" min="0.01" step="0.01" placeholder="Enter quantity" required>
+
+            <label for="expiryDate">Expiry Date</label>
+            <input type="date" id="expiryDate" required>
+
+            <button type="submit">Add Food</button>
+        </form>
+    </section>
+
+    <section class="summary-section">
+        <div class="summary-card">
+            <h3>Total Food Items</h3>
+            <p id="totalItems">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Total Quantity</h3>
+            <p id="totalQuantity">0 kg</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Expiring Soon</h3>
+            <p id="expiringItems">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Total Food Waste</h3>
+            <p id="totalWaste">0 kg</p>
+        </div>
+    </section>
+
+    <section class="inventory-section">
+        <h2>Food Inventory</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food Name</th>
+                        <th>Category</th>
+                        <th>Quantity (kg)</th>
+                        <th>Expiry Date</th>
+                        <th>Food Status</th>
+                    </tr>
+                </thead>
+                <tbody id="foodList"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="waste-section">
+        <h2>Food Waste Entry</h2>
+
+        <form id="wasteForm">
+
+            <label for="wasteFood">Select Food Item</label>
+            <select id="wasteFood" required>
+                <option value="">Select Food</option>
+            </select>
+
+            <label for="wasteQuantity">Waste Quantity (kg)</label>
+            <input type="number" id="wasteQuantity"
+                   min="0.01" step="0.01"
+                   placeholder="Enter waste quantity" required>
+
+            <label for="wasteReason">Waste Reason</label>
+            <select id="wasteReason" required>
+                <option value="">Select Reason</option>
+                <option value="Expired">Expired</option>
+                <option value="Spoiled">Spoiled</option>
+                <option value="Excess Food">Excess Food</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="wasteDate">Waste Date</label>
+            <input type="date" id="wasteDate" required>
+
+            <button type="submit">Submit Waste</button>
+        </form>
+    </section>
+
+    <section class="inventory-section">
+        <h2>Food Waste History</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food Name</th>
+                        <th>Waste Quantity (kg)</th>
+                        <th>Waste Reason</th>
+                        <th>Waste Date</th>
+                    </tr>
+                </thead>
+                <tbody id="wasteList"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="food.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResourceWise - Food Waste Analytics</title>
+    <link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Food Waste Analytics</h1>
+            <p>Monitor and analyse your food waste</p>
+        </header>
+
+        <section class="analytics-cards">
+            <div class="card">
+                <h3>Total Food Waste</h3>
+                <h2 id="totalWaste">0 kg</h2>
+            </div>
+
+            <div class="card">
+                <h3>Most Wasted Food</h3>
+                <h2 id="mostWasted">-</h2>
+            </div>
+
+            <div class="card">
+                <h3>Waste Entries</h3>
+                <h2 id="wasteEntries">0</h2>
+            </div>
+        </section>
+
+        <section class="report">
+            <h2>Food Waste History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food Name</th>
+                        <th>Waste Quantity</th>
+                        <th>Waste Reason</th>
+                        <th>Waste Date</th>
+                    </tr>
+                </thead>
+                <tbody id="wasteTable"></tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="analytics.js"></script>
+</body>
+</html>
