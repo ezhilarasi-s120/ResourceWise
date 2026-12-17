@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResourceWise - Water Monitoring</title>
+
+    <link rel="stylesheet" href="water.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="food.html">Food Monitoring</a>
+        <a href="water.html">Water Monitoring</a>
+        <a href="analytics.html">Food Analytics</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>💧 Water Monitoring System</h1>
+        <p>Monitor and manage your water usage and wastage.</p>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Water Usage</h3>
+            <h2 id="totalUsage">0.00 Litres</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Water Waste</h3>
+            <h2 id="totalWaste">0.00 Litres</h2>
+        </div>
+
+        <div class="card">
+            <h3>Usage Entries</h3>
+            <h2 id="usageCount">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Waste Entries</h3>
+            <h2 id="wasteCount">0</h2>
+        </div>
+
+    </section>
+
+    <!-- Add Water Usage -->
+    <section class="form-section">
+
+        <h2>Add Water Usage</h2>
+
+        <form id="usageForm">
+
+            <input
+                type="number"
+                id="usageAmount"
+                placeholder="Water Usage in Litres"
+                min="0.01"
+                step="0.01"
+                required
+            >
+
+            <select id="waterSource" required>
+                <option value="">Select Water Source</option>
+                <option value="Tank">Tank</option>
+                <option value="Borewell">Borewell</option>
+                <option value="Municipal">Municipal</option>
+            </select>
+
+            <button type="submit">Add Usage</button>
+
+        </form>
+
+    </section>
+
+    <!-- Water Waste Entry -->
+    <section class="form-section">
+
+        <h2>Water Waste Entry</h2>
+
+        <form id="wasteForm">
+
+            <input
+                type="number"
+                id="wasteAmount"
+                placeholder="Waste Quantity in Litres"
+                min="0.01"
+                step="0.01"
+                required
+            >
+
+            <select id="wasteReason" required>
+                <option value="">Select Waste Reason</option>
+                <option value="Leakage">Leakage</option>
+                <option value="Overflow">Overflow</option>
+                <option value="Unnecessary Usage">Unnecessary Usage</option>
+            </select>
+
+            <button type="submit">Add Water Waste</button>
+
+        </form>
+
+    </section>
+
+    <!-- Water Usage History -->
+    <section class="history-section">
+
+        <h2>Water Usage History</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Quantity</th>
+                    <th>Source</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="usageHistory"></tbody>
+        </table>
+
+    </section>
+
+    <!-- Water Waste History -->
+    <section class="history-section">
+
+        <h2>Water Waste History</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Quantity</th>
+                    <th>Reason</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="wasteHistory"></tbody>
+        </table>
+
+    </section>
+
+    <script src="water.js"></script>
+
+</body>
+</html>
