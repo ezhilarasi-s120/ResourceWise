@@ -44,7 +44,7 @@ ResourceWise is a web-based Food and Water Monitoring System designed to monitor
 
 ## 👩‍💻 Contributors
 - Ezhilarasi S.
-- Preethi
+- Preethi P
 
 ## 🎯 Objective
 To encourage responsible resource management by monitoring food and water consumption and minimizing wastage.
